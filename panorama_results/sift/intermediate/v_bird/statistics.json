@@ -1,0 +1,52 @@
+[
+  {
+    "scene": "v_bird_pair_2_to_3",
+    "feature_type": "SIFT",
+    "total_keypoints_img1": 2703,
+    "total_keypoints_img2": 3708,
+    "total_matches": 314,
+    "num_inliers": 261,
+    "inlier_ratio": 83.12101910828027,
+    "mean_reprojection_error": 1.2730429677130384
+  },
+  {
+    "scene": "v_bird_pair_1_to_2",
+    "feature_type": "SIFT",
+    "total_keypoints_img1": 3200,
+    "total_keypoints_img2": 2703,
+    "total_matches": 733,
+    "num_inliers": 654,
+    "inlier_ratio": 89.22237380627558,
+    "mean_reprojection_error": 0.8135385866408157
+  },
+  {
+    "scene": "v_bird_pair_0_to_1",
+    "feature_type": "SIFT",
+    "total_keypoints_img1": 3361,
+    "total_keypoints_img2": 3200,
+    "total_matches": 945,
+    "num_inliers": 927,
+    "inlier_ratio": 98.09523809523809,
+    "mean_reprojection_error": 0.5724392700136748
+  },
+  {
+    "scene": "v_bird_pair_4_to_3",
+    "feature_type": "SIFT",
+    "total_keypoints_img1": 4278,
+    "total_keypoints_img2": 3708,
+    "total_matches": 1136,
+    "num_inliers": 918,
+    "inlier_ratio": 80.80985915492957,
+    "mean_reprojection_error": 0.9054509796680754
+  },
+  {
+    "scene": "v_bird_pair_5_to_4",
+    "feature_type": "SIFT",
+    "total_keypoints_img1": 2344,
+    "total_keypoints_img2": 4278,
+    "total_matches": 87,
+    "num_inliers": 75,
+    "inlier_ratio": 86.20689655172413,
+    "mean_reprojection_error": 0.7003835633084945
+  }
+]

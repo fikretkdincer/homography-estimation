@@ -1,0 +1,52 @@
+[
+  {
+    "scene": "v_graffiti_pair_2_to_3",
+    "feature_type": "SIFT",
+    "total_keypoints_img1": 3506,
+    "total_keypoints_img2": 3668,
+    "total_matches": 1121,
+    "num_inliers": 1080,
+    "inlier_ratio": 96.34255129348796,
+    "mean_reprojection_error": 0.8320684706314031
+  },
+  {
+    "scene": "v_graffiti_pair_1_to_2",
+    "feature_type": "SIFT",
+    "total_keypoints_img1": 3062,
+    "total_keypoints_img2": 3506,
+    "total_matches": 920,
+    "num_inliers": 875,
+    "inlier_ratio": 95.1086956521739,
+    "mean_reprojection_error": 0.9056617463925059
+  },
+  {
+    "scene": "v_graffiti_pair_0_to_1",
+    "feature_type": "SIFT",
+    "total_keypoints_img1": 2674,
+    "total_keypoints_img2": 3062,
+    "total_matches": 977,
+    "num_inliers": 955,
+    "inlier_ratio": 97.7482088024565,
+    "mean_reprojection_error": 0.7421603784907461
+  },
+  {
+    "scene": "v_graffiti_pair_4_to_3",
+    "feature_type": "SIFT",
+    "total_keypoints_img1": 3923,
+    "total_keypoints_img2": 3668,
+    "total_matches": 901,
+    "num_inliers": 832,
+    "inlier_ratio": 92.3418423973363,
+    "mean_reprojection_error": 1.1307423680621003
+  },
+  {
+    "scene": "v_graffiti_pair_5_to_4",
+    "feature_type": "SIFT",
+    "total_keypoints_img1": 4791,
+    "total_keypoints_img2": 3923,
+    "total_matches": 1229,
+    "num_inliers": 1189,
+    "inlier_ratio": 96.7453213995118,
+    "mean_reprojection_error": 0.8074663324194782
+  }
+]

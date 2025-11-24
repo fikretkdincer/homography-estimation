@@ -1,0 +1,344 @@
+{
+  "v_weapons": {
+    "SIFT": {
+      "stats": [
+        {
+          "scene": "v_weapons_pair_2_to_3",
+          "feature_type": "SIFT",
+          "total_keypoints_img1": 3781,
+          "total_keypoints_img2": 4281,
+          "total_matches": 342,
+          "num_inliers": 301,
+          "inlier_ratio": 88.01169590643275,
+          "mean_reprojection_error": 1.0095238650888068
+        },
+        {
+          "scene": "v_weapons_pair_1_to_2",
+          "feature_type": "SIFT",
+          "total_keypoints_img1": 4116,
+          "total_keypoints_img2": 3781,
+          "total_matches": 1432,
+          "num_inliers": 1385,
+          "inlier_ratio": 96.71787709497207,
+          "mean_reprojection_error": 0.6333211615532471
+        },
+        {
+          "scene": "v_weapons_pair_0_to_1",
+          "feature_type": "SIFT",
+          "total_keypoints_img1": 4356,
+          "total_keypoints_img2": 4116,
+          "total_matches": 1854,
+          "num_inliers": 1829,
+          "inlier_ratio": 98.65156418554477,
+          "mean_reprojection_error": 0.6089576374016008
+        },
+        {
+          "scene": "v_weapons_pair_4_to_3",
+          "feature_type": "SIFT",
+          "total_keypoints_img1": 3884,
+          "total_keypoints_img2": 4281,
+          "total_matches": 761,
+          "num_inliers": 704,
+          "inlier_ratio": 92.50985545335085,
+          "mean_reprojection_error": 0.9456828772456373
+        },
+        {
+          "scene": "v_weapons_pair_5_to_4",
+          "feature_type": "SIFT",
+          "total_keypoints_img1": 3498,
+          "total_keypoints_img2": 3884,
+          "total_matches": 1752,
+          "num_inliers": 1703,
+          "inlier_ratio": 97.20319634703196,
+          "mean_reprojection_error": 0.5070374471111224
+        }
+      ],
+      "processing_time": 10.423435926437378
+    }
+  },
+  "v_circus": {
+    "SIFT": {
+      "stats": [
+        {
+          "scene": "v_circus_pair_2_to_3",
+          "feature_type": "SIFT",
+          "total_keypoints_img1": 3612,
+          "total_keypoints_img2": 3280,
+          "total_matches": 1157,
+          "num_inliers": 1103,
+          "inlier_ratio": 95.33275713050993,
+          "mean_reprojection_error": 0.6971637623319447
+        },
+        {
+          "scene": "v_circus_pair_1_to_2",
+          "feature_type": "SIFT",
+          "total_keypoints_img1": 3675,
+          "total_keypoints_img2": 3612,
+          "total_matches": 421,
+          "num_inliers": 353,
+          "inlier_ratio": 83.8479809976247,
+          "mean_reprojection_error": 1.2370122026322294
+        },
+        {
+          "scene": "v_circus_pair_0_to_1",
+          "feature_type": "SIFT",
+          "total_keypoints_img1": 4503,
+          "total_keypoints_img2": 3675,
+          "total_matches": 1666,
+          "num_inliers": 1640,
+          "inlier_ratio": 98.43937575030012,
+          "mean_reprojection_error": 0.45500323173659357
+        },
+        {
+          "scene": "v_circus_pair_4_to_3",
+          "feature_type": "SIFT",
+          "total_keypoints_img1": 3895,
+          "total_keypoints_img2": 3280,
+          "total_matches": 217,
+          "num_inliers": 153,
+          "inlier_ratio": 70.50691244239631,
+          "mean_reprojection_error": 1.2964269568746698
+        },
+        {
+          "scene": "v_circus_pair_5_to_4",
+          "feature_type": "SIFT",
+          "total_keypoints_img1": 3271,
+          "total_keypoints_img2": 3895,
+          "total_matches": 1186,
+          "num_inliers": 1103,
+          "inlier_ratio": 93.00168634064082,
+          "mean_reprojection_error": 0.8713742665070352
+        }
+      ],
+      "processing_time": 15.592330932617188
+    }
+  },
+  "v_soldiers": {
+    "SIFT": {
+      "stats": [
+        {
+          "scene": "v_soldiers_pair_2_to_3",
+          "feature_type": "SIFT",
+          "total_keypoints_img1": 550,
+          "total_keypoints_img2": 779,
+          "total_matches": 194,
+          "num_inliers": 181,
+          "inlier_ratio": 93.29896907216495,
+          "mean_reprojection_error": 1.0414979271926217
+        },
+        {
+          "scene": "v_soldiers_pair_1_to_2",
+          "feature_type": "SIFT",
+          "total_keypoints_img1": 451,
+          "total_keypoints_img2": 550,
+          "total_matches": 39,
+          "num_inliers": 34,
+          "inlier_ratio": 87.17948717948718,
+          "mean_reprojection_error": 0.8557860678249035
+        },
+        {
+          "scene": "v_soldiers_pair_0_to_1",
+          "feature_type": "SIFT",
+          "total_keypoints_img1": 618,
+          "total_keypoints_img2": 451,
+          "total_matches": 167,
+          "num_inliers": 158,
+          "inlier_ratio": 94.61077844311377,
+          "mean_reprojection_error": 0.9632804726166491
+        },
+        {
+          "scene": "v_soldiers_pair_4_to_3",
+          "feature_type": "SIFT",
+          "total_keypoints_img1": 1165,
+          "total_keypoints_img2": 779,
+          "total_matches": 290,
+          "num_inliers": 285,
+          "inlier_ratio": 98.27586206896551,
+          "mean_reprojection_error": 0.766326104733501
+        },
+        {
+          "scene": "v_soldiers_pair_5_to_4",
+          "feature_type": "SIFT",
+          "total_keypoints_img1": 1942,
+          "total_keypoints_img2": 1165,
+          "total_matches": 81,
+          "num_inliers": 68,
+          "inlier_ratio": 83.9506172839506,
+          "mean_reprojection_error": 1.1443118753420716
+        }
+      ],
+      "processing_time": 9.751525163650513
+    }
+  },
+  "v_graffiti": {
+    "SIFT": {
+      "stats": [
+        {
+          "scene": "v_graffiti_pair_2_to_3",
+          "feature_type": "SIFT",
+          "total_keypoints_img1": 3506,
+          "total_keypoints_img2": 3668,
+          "total_matches": 1121,
+          "num_inliers": 1080,
+          "inlier_ratio": 96.34255129348796,
+          "mean_reprojection_error": 0.8320684706314031
+        },
+        {
+          "scene": "v_graffiti_pair_1_to_2",
+          "feature_type": "SIFT",
+          "total_keypoints_img1": 3062,
+          "total_keypoints_img2": 3506,
+          "total_matches": 920,
+          "num_inliers": 875,
+          "inlier_ratio": 95.1086956521739,
+          "mean_reprojection_error": 0.9056617463925059
+        },
+        {
+          "scene": "v_graffiti_pair_0_to_1",
+          "feature_type": "SIFT",
+          "total_keypoints_img1": 2674,
+          "total_keypoints_img2": 3062,
+          "total_matches": 977,
+          "num_inliers": 955,
+          "inlier_ratio": 97.7482088024565,
+          "mean_reprojection_error": 0.7421603784907461
+        },
+        {
+          "scene": "v_graffiti_pair_4_to_3",
+          "feature_type": "SIFT",
+          "total_keypoints_img1": 3923,
+          "total_keypoints_img2": 3668,
+          "total_matches": 901,
+          "num_inliers": 832,
+          "inlier_ratio": 92.3418423973363,
+          "mean_reprojection_error": 1.1307423680621003
+        },
+        {
+          "scene": "v_graffiti_pair_5_to_4",
+          "feature_type": "SIFT",
+          "total_keypoints_img1": 4791,
+          "total_keypoints_img2": 3923,
+          "total_matches": 1229,
+          "num_inliers": 1189,
+          "inlier_ratio": 96.7453213995118,
+          "mean_reprojection_error": 0.8074663324194782
+        }
+      ],
+      "processing_time": 9.106582880020142
+    }
+  },
+  "v_boat": {
+    "SIFT": {
+      "stats": [
+        {
+          "scene": "v_boat_pair_2_to_3",
+          "feature_type": "SIFT",
+          "total_keypoints_img1": 6558,
+          "total_keypoints_img2": 6888,
+          "total_matches": 1628,
+          "num_inliers": 1607,
+          "inlier_ratio": 98.71007371007371,
+          "mean_reprojection_error": 0.7376703879065256
+        },
+        {
+          "scene": "v_boat_pair_1_to_2",
+          "feature_type": "SIFT",
+          "total_keypoints_img1": 8548,
+          "total_keypoints_img2": 6558,
+          "total_matches": 2018,
+          "num_inliers": 2003,
+          "inlier_ratio": 99.25668979187314,
+          "mean_reprojection_error": 0.48880465730758704
+        },
+        {
+          "scene": "v_boat_pair_0_to_1",
+          "feature_type": "SIFT",
+          "total_keypoints_img1": 8849,
+          "total_keypoints_img2": 8548,
+          "total_matches": 2152,
+          "num_inliers": 2125,
+          "inlier_ratio": 98.7453531598513,
+          "mean_reprojection_error": 0.592743078511647
+        },
+        {
+          "scene": "v_boat_pair_4_to_3",
+          "feature_type": "SIFT",
+          "total_keypoints_img1": 5269,
+          "total_keypoints_img2": 6888,
+          "total_matches": 1339,
+          "num_inliers": 1269,
+          "inlier_ratio": 94.77221807318895,
+          "mean_reprojection_error": 0.9455839886479239
+        },
+        {
+          "scene": "v_boat_pair_5_to_4",
+          "feature_type": "SIFT",
+          "total_keypoints_img1": 4931,
+          "total_keypoints_img2": 5269,
+          "total_matches": 905,
+          "num_inliers": 842,
+          "inlier_ratio": 93.03867403314918,
+          "mean_reprojection_error": 1.1359662009492246
+        }
+      ],
+      "processing_time": 11.255649089813232
+    }
+  },
+  "v_bird": {
+    "SIFT": {
+      "stats": [
+        {
+          "scene": "v_bird_pair_2_to_3",
+          "feature_type": "SIFT",
+          "total_keypoints_img1": 2703,
+          "total_keypoints_img2": 3708,
+          "total_matches": 314,
+          "num_inliers": 261,
+          "inlier_ratio": 83.12101910828027,
+          "mean_reprojection_error": 1.2730429677130384
+        },
+        {
+          "scene": "v_bird_pair_1_to_2",
+          "feature_type": "SIFT",
+          "total_keypoints_img1": 3200,
+          "total_keypoints_img2": 2703,
+          "total_matches": 733,
+          "num_inliers": 654,
+          "inlier_ratio": 89.22237380627558,
+          "mean_reprojection_error": 0.8135385866408157
+        },
+        {
+          "scene": "v_bird_pair_0_to_1",
+          "feature_type": "SIFT",
+          "total_keypoints_img1": 3361,
+          "total_keypoints_img2": 3200,
+          "total_matches": 945,
+          "num_inliers": 927,
+          "inlier_ratio": 98.09523809523809,
+          "mean_reprojection_error": 0.5724392700136748
+        },
+        {
+          "scene": "v_bird_pair_4_to_3",
+          "feature_type": "SIFT",
+          "total_keypoints_img1": 4278,
+          "total_keypoints_img2": 3708,
+          "total_matches": 1136,
+          "num_inliers": 918,
+          "inlier_ratio": 80.80985915492957,
+          "mean_reprojection_error": 0.9054509796680754
+        },
+        {
+          "scene": "v_bird_pair_5_to_4",
+          "feature_type": "SIFT",
+          "total_keypoints_img1": 2344,
+          "total_keypoints_img2": 4278,
+          "total_matches": 87,
+          "num_inliers": 75,
+          "inlier_ratio": 86.20689655172413,
+          "mean_reprojection_error": 0.7003835633084945
+        }
+      ],
+      "processing_time": 47.40567088127136
+    }
+  }
+}

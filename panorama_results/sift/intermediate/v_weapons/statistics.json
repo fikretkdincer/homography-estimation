@@ -1,0 +1,52 @@
+[
+  {
+    "scene": "v_weapons_pair_2_to_3",
+    "feature_type": "SIFT",
+    "total_keypoints_img1": 3781,
+    "total_keypoints_img2": 4281,
+    "total_matches": 342,
+    "num_inliers": 301,
+    "inlier_ratio": 88.01169590643275,
+    "mean_reprojection_error": 1.0095238650888068
+  },
+  {
+    "scene": "v_weapons_pair_1_to_2",
+    "feature_type": "SIFT",
+    "total_keypoints_img1": 4116,
+    "total_keypoints_img2": 3781,
+    "total_matches": 1432,
+    "num_inliers": 1385,
+    "inlier_ratio": 96.71787709497207,
+    "mean_reprojection_error": 0.6333211615532471
+  },
+  {
+    "scene": "v_weapons_pair_0_to_1",
+    "feature_type": "SIFT",
+    "total_keypoints_img1": 4356,
+    "total_keypoints_img2": 4116,
+    "total_matches": 1854,
+    "num_inliers": 1829,
+    "inlier_ratio": 98.65156418554477,
+    "mean_reprojection_error": 0.6089576374016008
+  },
+  {
+    "scene": "v_weapons_pair_4_to_3",
+    "feature_type": "SIFT",
+    "total_keypoints_img1": 3884,
+    "total_keypoints_img2": 4281,
+    "total_matches": 761,
+    "num_inliers": 704,
+    "inlier_ratio": 92.50985545335085,
+    "mean_reprojection_error": 0.9456828772456373
+  },
+  {
+    "scene": "v_weapons_pair_5_to_4",
+    "feature_type": "SIFT",
+    "total_keypoints_img1": 3498,
+    "total_keypoints_img2": 3884,
+    "total_matches": 1752,
+    "num_inliers": 1703,
+    "inlier_ratio": 97.20319634703196,
+    "mean_reprojection_error": 0.5070374471111224
+  }
+]

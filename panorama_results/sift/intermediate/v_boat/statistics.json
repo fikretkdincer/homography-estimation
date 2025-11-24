@@ -1,0 +1,52 @@
+[
+  {
+    "scene": "v_boat_pair_2_to_3",
+    "feature_type": "SIFT",
+    "total_keypoints_img1": 6558,
+    "total_keypoints_img2": 6888,
+    "total_matches": 1628,
+    "num_inliers": 1607,
+    "inlier_ratio": 98.71007371007371,
+    "mean_reprojection_error": 0.7376703879065256
+  },
+  {
+    "scene": "v_boat_pair_1_to_2",
+    "feature_type": "SIFT",
+    "total_keypoints_img1": 8548,
+    "total_keypoints_img2": 6558,
+    "total_matches": 2018,
+    "num_inliers": 2003,
+    "inlier_ratio": 99.25668979187314,
+    "mean_reprojection_error": 0.48880465730758704
+  },
+  {
+    "scene": "v_boat_pair_0_to_1",
+    "feature_type": "SIFT",
+    "total_keypoints_img1": 8849,
+    "total_keypoints_img2": 8548,
+    "total_matches": 2152,
+    "num_inliers": 2125,
+    "inlier_ratio": 98.7453531598513,
+    "mean_reprojection_error": 0.592743078511647
+  },
+  {
+    "scene": "v_boat_pair_4_to_3",
+    "feature_type": "SIFT",
+    "total_keypoints_img1": 5269,
+    "total_keypoints_img2": 6888,
+    "total_matches": 1339,
+    "num_inliers": 1269,
+    "inlier_ratio": 94.77221807318895,
+    "mean_reprojection_error": 0.9455839886479239
+  },
+  {
+    "scene": "v_boat_pair_5_to_4",
+    "feature_type": "SIFT",
+    "total_keypoints_img1": 4931,
+    "total_keypoints_img2": 5269,
+    "total_matches": 905,
+    "num_inliers": 842,
+    "inlier_ratio": 93.03867403314918,
+    "mean_reprojection_error": 1.1359662009492246
+  }
+]
